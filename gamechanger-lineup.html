@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Set your batting order in Walk-Up Hype from a GameChanger Lineup Card PDF or a screenshot of your lineup. No account connection needed." />
+  <title>Use a GameChanger Lineup in Walk-Up Hype</title>
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .guide-inner {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 80px 24px 100px;
+    }
+    .guide-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      color: var(--gray);
+      margin-bottom: 40px;
+      transition: color 0.2s;
+    }
+    .guide-back:hover { color: var(--white); }
+    .guide-eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .guide-title {
+      font-size: clamp(32px, 7vw, 52px);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      color: var(--white);
+      margin-bottom: 16px;
+    }
+    .guide-subtitle {
+      font-size: 17px;
+      color: var(--gray);
+      line-height: 1.6;
+      margin-bottom: 48px;
+      max-width: 560px;
+    }
+    .guide-heading {
+      font-size: 24px;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+      line-height: 1.2;
+      color: var(--white);
+      margin: 56px 0 20px;
+    }
+    .guide-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+    .guide-step {
+      display: flex;
+      gap: 20px;
+      padding: 28px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+    .guide-step:first-child { border-top: 1px solid rgba(255,255,255,0.07); }
+    .guide-step-number {
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: var(--black);
+      font-size: 15px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+    .guide-step-body { flex: 1; min-width: 0; }
+    .guide-step-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+    .guide-step-desc {
+      font-size: 15px;
+      color: var(--gray);
+      line-height: 1.6;
+    }
+    .guide-step-desc strong { color: var(--white); }
+    .guide-step-path {
+      display: inline-block;
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 6px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-family: monospace;
+      color: var(--white);
+      margin-top: 8px;
+    }
+    .guide-text {
+      font-size: 15px;
+      color: var(--gray);
+      line-height: 1.6;
+    }
+    .guide-text strong { color: var(--white); }
+    .guide-qa { padding: 20px 0; border-top: 1px solid rgba(255,255,255,0.07); }
+    .guide-qa h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.35;
+      margin-bottom: 6px;
+    }
+    .done-banner {
+      background: var(--navy);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      margin-top: 48px;
+      text-align: center;
+    }
+    .done-banner h3 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+    .done-banner p {
+      font-size: 15px;
+      color: var(--gray);
+      line-height: 1.6;
+      max-width: 480px;
+      margin: 0 auto 20px;
+    }
+    .guide-disclaimer {
+      font-size: 13px;
+      color: var(--gray);
+      line-height: 1.6;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="guide-inner">
+
+    <a href="index.html" class="guide-back">← Back to Walk-Up Hype</a>
+
+    <p class="guide-eyebrow">How-to guide</p>
+    <h1 class="guide-title">Use a GameChanger lineup in Walk-Up Hype</h1>
+    <p class="guide-subtitle">
+      Already set your batting order in GameChanger? Save its Lineup Card PDF and bring it into
+      Walk-Up Hype, so you don't have to set the order twice. There's no account to connect.
+    </p>
+
+    <div class="guide-steps">
+
+      <div class="guide-step">
+        <div class="guide-step-number">1</div>
+        <div class="guide-step-body">
+          <p class="guide-step-title">Get the Lineup Card PDF from GameChanger</p>
+          <p class="guide-step-desc">
+            Open your game in GameChanger and tap <strong>Score Game</strong>, then <strong>My Team</strong>,
+            then <strong>Lineup Card PDF</strong>.
+          </p>
+          <span class="guide-step-path">Score Game → My Team → Lineup Card PDF</span>
+        </div>
+      </div>
+
+      <div class="guide-step">
+        <div class="guide-step-number">2</div>
+        <div class="guide-step-body">
+          <p class="guide-step-title">Save it to the phone running the music</p>
+          <p class="guide-step-desc">
+            Save the PDF to Files. If someone else runs the music, send it to them first.
+          </p>
+        </div>
+      </div>
+
+      <div class="guide-step">
+        <div class="guide-step-number">3</div>
+        <div class="guide-step-body">
+          <p class="guide-step-title">Open it in Walk-Up Hype</p>
+          <p class="guide-step-desc">
+            Open your team, tap <strong>UPDATE LINEUP</strong>, then <strong>Lineup card PDF</strong>,
+            and choose the file. New team? Tap <strong>+</strong> on the Teams screen, then
+            <strong>Create team from lineup card</strong>.
+          </p>
+        </div>
+      </div>
+
+      <div class="guide-step">
+        <div class="guide-step-number">4</div>
+        <div class="guide-step-body">
+          <p class="guide-step-title">Check it and confirm</p>
+          <p class="guide-step-desc">
+            Walk-Up Hype shows you who it found. Tap any name it wants you to check, then tap
+            <strong>Update lineup</strong>. For a new team, fix any names or jersey numbers, give the
+            team a name, and tap <strong>Create team</strong>.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <h2 class="guide-heading">Questions</h2>
+
+    <div class="guide-qa">
+      <h3>Do I need to connect my GameChanger account?</h3>
+      <p class="guide-text">No. Walk-Up Hype only reads the file or image you choose.</p>
+    </div>
+
+    <div class="guide-qa">
+      <h3>Will updating the lineup change anyone's songs or announcements?</h3>
+      <p class="guide-text">No. When a player on the card matches a player on your team, their song and announcement stay with them.</p>
+    </div>
+
+    <div class="guide-qa">
+      <h3>What happens to players who aren't on the card?</h3>
+      <p class="guide-text">They stay on your team and sit out that game. Walk-Up Hype never deletes a player, and it only adds a new one when you tap to add them.</p>
+    </div>
+
+    <div class="guide-qa">
+      <h3>Can I use a screenshot instead of the PDF?</h3>
+      <p class="guide-text">Yes. Choose <strong>Screenshot or photo</strong> instead. You can pick up to 5 images if the lineup runs across a few screens. The PDF is the most accurate, so use it when you can.</p>
+    </div>
+
+    <div class="guide-qa">
+      <h3>What if my team doesn't use GameChanger?</h3>
+      <p class="guide-text">That works too. Use a PDF from another scorekeeping app, a screenshot of any app's lineup screen, or a photo of a paper lineup card. For a photo, lay the card flat in good light, then check the names.</p>
+    </div>
+
+    <div class="guide-qa">
+      <h3>Is there a limit on the free version?</h3>
+      <p class="guide-text">Free accounts can bring in up to 12 players from a lineup.</p>
+    </div>
+
+    <div class="done-banner">
+      <h3>Get ready for game day.</h3>
+      <p>Walk-Up Hype plays each kid's song and announcement in batting order, so you can keep your eyes on the game.</p>
+      <a href="https://apps.apple.com/us/app/walk-up-hype/id6760152910" class="btn-primary">Download Walk-Up Hype</a>
+    </div>
+
+    <p class="guide-disclaimer">
+      GameChanger is a trademark of its respective owner. Walk-Up Hype is not affiliated with or endorsed by GameChanger.
+    </p>
+
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/icon.png" alt="Walk-Up Hype" class="footer-icon" onerror="this.style.display='none'" />
+        <span class="footer-wordmark">Walk-Up Hype</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="mailto:support@walkuphype.com">Support</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="privacy.html">Privacy Policy</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="terms.html">Terms of Use</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="refunds.html">Refunds</a>
+      </nav>
+      <p class="footer-legal">
+        &copy; 2026 Walk-Up Hype. Not affiliated with MLB or Apple.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
